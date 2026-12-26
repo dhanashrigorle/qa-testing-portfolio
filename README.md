@@ -1,10 +1,10 @@
-# 🧪 Software QA Testing Portfolio
+# 🧪 Senior Software QA Testing Portfolio
 
-### Dhanashri Gorle | Software QA Engineer | 8 Years of Experience
+### Dhanashri Raju Gorle | Senior Software QA Engineer | 8 Years of Experience
 
-Welcome to my Software QA Testing Portfolio!
+Welcome to my Senior Software QA Testing Portfolio!
 
-I am a Software QA professional with **8 years of experience** in Manual Testing and API Testing across multiple application domains.
+I am a Senior Software QA professional with **8 years of experience** in Manual Testing and API Testing across multiple application domains.
 
 This repository showcases my QA knowledge, testing approach, practical documentation and exploration of automation and AI-assisted testing.
 
