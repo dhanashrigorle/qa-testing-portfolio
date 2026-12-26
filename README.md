@@ -26,6 +26,13 @@ My focus is on delivering quality software through structured testing, effective
 
 ---
 
+## 🏆 Awards & Recognition
+
+### Best QA of the Quarter Award
+- Received the **Best QA of the Quarter Award twice** in recognition of contributions and performance in Software Quality Assurance.
+
+---
+
 ## 🛠️ Skills & Testing Tools
 
 ### Testing Expertise
