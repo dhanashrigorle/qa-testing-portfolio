@@ -26,6 +26,22 @@ My focus is on delivering quality software through structured testing, effective
 
 ---
 
+## 📂 Portfolio Sections
+
+Explore my QA testing work and sample documentation:
+
+| Section | What you'll find |
+|---|---|
+| [01 - Test Planning](./01-Test-Planning/) | Test strategy and test scenarios |
+| [02 - API Testing](./02-API-Testing/) | Postman collection, API documentation, negative testing and coverage matrix |
+| [03 - Functional Testing](./03-Functional-Testing/) | Functional test cases, RTM, execution and closure reports |
+| [04 - Defect Management](./04-Defect-Management/) | Defect reports, bug life cycle, severity vs priority and defect metrics |
+| [05 - Test Strategy and Planning](./05-Test-Strategy-and-Planning/) | Quarterly release regression, MVP scenario execution, risk-based testing and regression strategy |
+
+*Note: Portfolio examples are created for demonstration and do not contain confidential company information.*
+
+---
+
 ## 🏆 Awards & Recognition
 
 ### Best QA of the Quarter Award
