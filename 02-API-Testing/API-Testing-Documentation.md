@@ -1,104 +1,77 @@
-# E-Commerce API Testing Portfolio
+# E-commerce API Testing – Documentation
 
 ## 1. Project Overview
 
-This project demonstrates practical API testing of an e-commerce application using the DummyJSON practice API.
+This project demonstrates REST API testing of an e-commerce application using **Postman** and the DummyJSON public API.
 
-The objective is to validate API endpoints, verify response data, check HTTP status codes, and perform automated response validations using Postman.
+The objective is to validate API endpoints, HTTP status codes, response data, response structure, and basic business rules through automated test scripts.
 
 ## 2. Tools and Technologies
 
 - **API Testing Tool:** Postman
-- **Practice API:** DummyJSON
-- **Testing Technique:** Manual API Testing and Automated Response Validation
-- **Scripting:** JavaScript (Postman scripts)
+- **API:** DummyJSON
+- **Protocol:** REST API
 - **Data Format:** JSON
+- **Test Scripting:** JavaScript (Postman Tests)
 
-## 3. API Endpoints Covered
+## 3. API Test Coverage
 
-Base URL: `https://dummyjson.com`
-
-| HTTP Method | Endpoint | Test Objective |
+| HTTP Method | Test Scenario | Endpoint |
 |---|---|---|
-| GET | `/products` | Retrieve all products |
-| GET | `/products/1` | Retrieve a product by ID |
-| POST | `/products/add` | Create a new product |
-| PUT | `/products/1` | Update product details |
-| PATCH | `/products/1` | Update product price |
-| DELETE | `/products/1` | Simulate product deletion |
+| GET | Retrieve all products | `/products` |
+| GET | Retrieve product by ID | `/products/1` |
+| POST | Create a new product | `/products/add` |
+| PUT | Update product details | `/products/1` |
+| PATCH | Update product price | `/products/1` |
+| DELETE | Delete a product | `/products/1` |
 
-## 4. Testing Scenarios
+## 4. Test Execution Summary
 
-### GET – Retrieve All Products
-- Verify HTTP status code.
-- Validate response time.
-- Verify response is valid JSON.
-- Verify products data is available.
-- Validate first product details.
-
-### GET – Retrieve Product by ID
-- Verify HTTP status code.
-- Validate product ID.
-- Verify product title is not empty.
-- Verify product price is a positive number.
-
-### POST – Create Product
-- Verify HTTP status code 201.
-- Validate product title.
-- Verify product price.
-- Verify generated product ID.
-
-### PUT – Update Product
-- Verify HTTP status code.
-- Validate product ID.
-- Verify updated product title.
-- Verify updated product price.
-
-### PATCH – Update Product Price
-- Verify HTTP status code.
-- Validate product ID.
-- Verify updated price is 149.
-
-### DELETE – Delete Product
-- Verify HTTP status code.
-- Validate deleted product ID.
-- Verify product title is available in the response.
-- Verify the response indicates deletion.
-
-## 5. Automated Test Results
-
-| API Request | Tests Passed |
+| API Request | Passed Assertions |
 |---|---:|
-| GET – All Products | 5/5 |
-| GET – Product by ID | 4/4 |
-| POST – Create Product | 4/4 |
+| GET – Get All Products | 5/5 |
+| GET – Get Product by ID | 4/4 |
+| POST – Create New Product | 4/4 |
 | PUT – Update Product | 4/4 |
-| PATCH – Update Price | 3/3 |
+| PATCH – Update Product Price | 3/3 |
 | DELETE – Delete Product | 4/4 |
 | **Total** | **24/24** |
 
-## 6. Testing Approach
+**Execution Result: 24 assertions passed out of 24.**
 
-- Executed API requests using different HTTP methods.
-- Validated HTTP status codes and response data.
-- Checked JSON response structure and field values.
-- Used Postman JavaScript scripts for automated assertions.
-- Verified successful product creation and update responses.
-- Validated the simulated deletion response.
+## 5. Validation Performed
+
+The following validations were performed:
+
+- HTTP status code validation.
+- Response time validation.
+- JSON response format validation.
+- Response structure and data type validation.
+- Product ID validation.
+- Product title validation.
+- Product price validation.
+- Product creation and update response validation.
+- Product deletion response validation.
+
+## 6. Key Observations
+
+- GET requests successfully retrieved product information.
+- POST request returned a successful product creation response.
+- PUT request returned updated product details.
+- PATCH request returned the updated product price.
+- DELETE request returned a successful deletion response.
+- Postman test scripts helped automate response validations.
 
 ## 7. Important Note
 
-DummyJSON is a practice API. Create, update, and delete operations simulate API behavior and do not permanently modify the underlying product database.
+This project uses DummyJSON, a public practice API. POST, PUT, PATCH, and DELETE operations simulate API behavior and do not represent permanent changes to a real e-commerce database.
 
-## 8. Key Learning Outcomes
+## 8. Project Files
 
-- Understanding REST API operations.
-- Working with GET, POST, PUT, PATCH and DELETE methods.
-- Validating API responses using Postman.
-- Writing automated response tests using JavaScript.
-- Understanding status codes and JSON response structures.
+The exported Postman collection is available in this folder.
+
+It contains the API requests and associated test scripts used for this practice project.
 
 ---
 
-**Project Status:** Completed  
-**Project Type:** Personal QA Portfolio Practice Project
+**Created as part of my Software QA Testing Portfolio.**
